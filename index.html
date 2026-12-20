@@ -1,0 +1,179 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#093c34">
+  <meta name="description" content="金桥·翠湖坐落于阿克苏市幸福公园西侧。浏览建面约119–186㎡湖景住宅户型、幸福公园实景与项目区位，联系阿克苏金桥幸福里营销中心（祥和路店）预约看房。">
+  <title>金桥·翠湖｜阿克苏幸福公园畔湖景住宅</title>
+  <link rel="icon" href="media/mark.png">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="plans.js"></script>
+  <script defer src="site.js"></script>
+</head>
+<body>
+  <svg class="symbols" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="arrow" viewBox="0 0 24 24"><path d="M2 12h19m-7-7 7 7-7 7"/></symbol>
+    <symbol id="diagonal" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></symbol>
+    <symbol id="play" viewBox="0 0 24 24"><path d="M8 5 19 12 8 19Z" stroke-linejoin="round" fill="currentColor"/></symbol>
+    <symbol id="pin" viewBox="0 0 24 24"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.7"/></symbol>
+    <symbol id="phone" viewBox="0 0 24 24"><path d="M6.5 3H4a2 2 0 0 0-2 2 19 19 0 0 0 17 17 2 2 0 0 0 2-2v-3a1 1 0 0 0-.8-1l-4.4-1.2a1 1 0 0 0-1 .3l-1.7 1.7A16 16 0 0 1 7.2 11l1.7-1.7a1 1 0 0 0 .3-1L8 4a1.5 1.5 0 0 0-1.5-1Z"/></symbol>
+    <symbol id="close" viewBox="0 0 24 24"><path d="M5 5 19 19M5 19 19 5"/></symbol>
+    <symbol id="zoom" viewBox="0 0 24 24"><circle cx="10" cy="10" r="7.5"/><path d="m16 16 6 6M6 10h8m-4-4v8"/></symbol>
+    <symbol id="copy" viewBox="0 0 24 24"><rect x="8" y="8" width="12" height="13" rx="1.5"/><path d="M15 5V3H3v13h2"/></symbol>
+  </svg>
+  <a class="skip" href="#park">跳到项目介绍</a>
+  <header id="mast">
+    <a class="brand" href="#home"><img src="media/signature.png" width="620" height="112" alt="金桥·翠湖"></a>
+    <nav aria-label="主导航" id="nav">
+      <a href="#home" aria-current="location">首页</a>
+      <a href="#park">幸福公园</a>
+      <a href="#homes">臻选户型</a>
+      <a href="#location">项目区位</a>
+      <a href="#developer">金桥地产</a>
+    </nav>
+    <button class="book" data-visit><svg><use href="#phone"/></svg>预约看房</button>
+    <button class="menu" aria-controls="nav" aria-expanded="false" aria-label="展开导航"><i></i><i></i></button>
+  </header>
+  <main>
+    <section class="hero" id="home" aria-label="翠湖画卷与公园实景" aria-roledescription="轮播图">
+      <div class="scenery" aria-hidden="true">
+        <div class="scene active">
+          <picture>
+            <source media="(max-aspect-ratio: 1/1)" srcset="media/portrait.jpg">
+            <img id="water" src="media/panorama.jpg" alt="" fetchpriority="high">
+          </picture>
+          <canvas id="reflection"></canvas>
+          <img src="media/gold.png" class="gold" alt="">
+        </div>
+        <div class="scene photo"><img src="media/park.jpg" alt=""></div>
+        <div class="scene photo"><img src="media/flight.jpg" alt=""></div>
+      </div>
+      <div class="headline">
+        <h1>金桥<span>·</span>翠湖</h1>
+        <div class="roman" lang="en">JINQIAO LAKEVILLE</div>
+        <p class="intro">幸福公园畔 <b></b> 建面约 119–186 ㎡ 湖景住宅</p>
+        <div class="hero-actions">
+          <a class="button sand" href="#homes">探索户型<svg><use href="#arrow"/></svg></a>
+          <button class="watch" data-film><span class="circle"><svg><use href="#play"/></svg></span>观看影片</button>
+        </div>
+      </div>
+      <div class="hero-foot">
+        <div class="slides">
+          <button class="circle previous" aria-label="上一幅"><svg><use href="#arrow"/></svg></button>
+          <button class="circle next" aria-label="下一幅"><svg><use href="#arrow"/></svg></button>
+          <div class="counter" aria-hidden="true"><span id="number">01</span><span class="track"><i></i></span>03</div>
+        </div>
+        <a href="#park" class="circle down" aria-label="往下浏览幸福公园"><svg aria-hidden="true"><use href="#arrow"/></svg></a>
+        <div class="thumbnails" role="group" aria-label="选择景观">
+          <button aria-label="翠湖画卷" aria-pressed="true"><img src="media/panorama.jpg" alt=""><img src="media/gold.png" alt=""></button>
+          <button aria-label="幸福公园实景" aria-pressed="false"><img src="media/park.jpg" alt=""></button>
+          <button aria-label="环湖跑道航拍" aria-pressed="false"><img src="media/flight.jpg" alt=""></button>
+        </div>
+        <span class="sr" aria-live="polite" id="scene-name">翠湖画卷</span>
+      </div>
+    </section>
+
+    <section class="park spread" id="park">
+      <div class="copy">
+        <h2>幸福公园<br>就在家门口</h2>
+        <p>金桥·翠湖坐落在约 13 万平方米的幸福公园西侧。沿亲水木栈道走向景观桥，湖心岛就在眼前。想慢跑一圈，环湖跑道约 2 公里。</p>
+        <button class="text-link" data-film><svg><use href="#play"/></svg>航拍幸福公园 <span>00:35</span></button>
+      </div>
+      <button class="still" data-film aria-label="播放幸福公园影片，35 秒">
+        <img src="media/park.jpg" alt="幸福公园湖面、亭阁与天际线的倒影" loading="lazy">
+        <span class="circle"><svg><use href="#play"/></svg></span>
+      </button>
+    </section>
+
+    <section class="homes" id="homes">
+      <div class="section-top">
+        <h2>臻选户型</h2>
+        <div class="filter" role="group" aria-label="按居室筛选">
+          <button data-rooms="0" aria-pressed="true">全部</button>
+          <button data-rooms="3" aria-pressed="false">三室</button>
+          <button data-rooms="4" aria-pressed="false">四室</button>
+        </div>
+      </div>
+      <div class="plan-list" role="group" aria-label="选择户型"></div>
+      <div class="plan-body">
+        <button class="drawing" aria-label="放大查看户型图">
+          <img id="plan-image" alt="A 户型平面图" src="media/plans/a.jpg" loading="lazy">
+          <span class="circle"><svg><use href="#zoom"/></svg></span>
+        </button>
+        <div class="plan-info">
+          <div aria-live="polite" aria-atomic="true">
+            <h3 id="plan-name"></h3>
+            <div class="area">建面约 <strong id="area"></strong> ㎡</div>
+            <p id="floor"></p>
+            <p id="notes"></p>
+          </div>
+          <button class="button pine" id="ask">预约看房<svg><use href="#diagonal"/></svg></button>
+        </div>
+      </div>
+      <p class="small">户型图仅供参考，具体面积、尺寸及交付标准以购房合同为准。</p>
+    </section>
+
+    <section class="location spread" id="location">
+      <div class="copy">
+        <h2>四大商圈之间</h2>
+        <p>阿克苏市团结路与幸福北路交汇处，幸福公园西侧，金兰广场对面。</p>
+        <dl>
+          <div><dt>商圈</dt><dd>步行街、天百与兴隆街、金桥、金兰广场</dd></div>
+          <div><dt>医疗</dt><dd>人民医院、农一师医院</dd></div>
+          <div><dt>日常</dt><dd>幸福公园、早市、菜市场</dd></div>
+        </dl>
+        <button class="text-link" data-visit>查看到访地址<svg><use href="#diagonal"/></svg></button>
+      </div>
+      <button class="map" aria-label="放大查看完整项目区位图">
+        <img src="media/region.jpg" alt="金桥幸福里及周边区位示意图" loading="lazy">
+        <span><svg><use href="#zoom"/></svg>查看完整区位图</span>
+      </button>
+    </section>
+
+    <section id="developer" class="developer">
+      <div class="copy">
+        <h2>好房子，金桥造</h2>
+        <p>金桥地产扎根本地 25 年，累计开发面积约 765 万平方米，服务近 20 万业主。继金桥·启元、金桥云锦东方、金桥现代城之后，金桥·幸福里推出全新湖景住宅金桥·翠湖。</p>
+        <button class="text-link" id="owners">查看老业主福利<svg><use href="#diagonal"/></svg></button>
+      </div>
+      <div class="address">
+        <h3>到访地址</h3>
+        <p id="office-name">阿克苏金桥幸福里营销中心（祥和路店）</p>
+        <a class="hotline" href="tel:09972626666">0997 262 6666</a>
+        <a class="text-link directions" target="_blank" rel="noopener"><svg><use href="#pin"/></svg>一键导航</a>
+      </div>
+    </section>
+  </main>
+  <footer>阿克苏金桥房地产开发有限责任公司<a href="#home">返回顶部<svg><use href="#arrow"/></svg></a></footer>
+
+  <dialog id="visit" aria-labelledby="visit-title">
+    <button class="dismiss" aria-label="关闭"><svg><use href="#close"/></svg></button>
+    <img class="mark" src="media/mark.png" alt="">
+    <h2 id="visit-title">预约看房</h2>
+    <p id="interest"></p>
+    <p>请致电营销中心，与顾问确认到访时间。</p>
+    <div class="number-row">
+      <a class="hotline" href="tel:09972626666">0997 262 6666</a>
+      <button class="duplicate" aria-label="复制电话号码" data-copy="09972626666"><svg><use href="#copy"/></svg></button>
+    </div>
+    <p class="destination"><svg><use href="#pin"/></svg><span></span></p>
+    <div class="visit-actions">
+      <a class="button pine" href="tel:09972626666">拨打电话</a>
+      <a class="button directions" target="_blank" rel="noopener">一键导航<svg><use href="#diagonal"/></svg></a>
+    </div>
+    <span id="feedback" role="status"></span>
+  </dialog>
+  <dialog id="viewer" aria-label="查看项目影像">
+    <div class="viewer-top">
+      <span id="caption"></span>
+      <button id="scale">放大</button>
+      <button class="dismiss" aria-label="关闭"><svg><use href="#close"/></svg></button>
+    </div>
+    <div class="viewport" tabindex="0">
+      <img id="expanded" src="media/plans/a.jpg" alt="A 户型平面图">
+      <video controls playsinline preload="none" poster="media/flight.jpg" hidden src="media/park.mp4"></video>
+    </div>
+  </dialog>
+</body>
+</html>
